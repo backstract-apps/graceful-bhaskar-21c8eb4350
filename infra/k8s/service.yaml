@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: graceful-bhaskar-21c8eb4350-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: graceful-bhaskar-21c8eb4350
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
